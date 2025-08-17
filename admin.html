@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <title>پنل مدیریت کوک یار</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>پنل مدیریت</h1>
+    <ul id="report"></ul>
+  </div>
+  <script>
+    const results = JSON.parse(localStorage.getItem("results") || "[]");
+    const ul = document.getElementById("report");
+    if (results.length === 0) {
+      ul.innerHTML = "<li>هیچ نتیجه‌ای ثبت نشده است.</li>";
+    } else {
+      results.forEach(r => {
+        ul.innerHTML += `<li>${r.name} → نمره: ${r.score}</li>`;
+      });
+    }
+  </script>
+</body>
+</html>

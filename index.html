@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <title>کوک یار - آزمون دانش‌آموز</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>آزمون آنلاین کوک یار</h1>
+    <input type="text" id="studentName" placeholder="نام خود را وارد کنید">
+    <button onclick="startExam()">شروع آزمون</button>
+
+    <div id="exam" style="display:none;">
+      <div id="questions"></div>
+      <button onclick="submitAnswers()">ارسال پاسخ‌ها</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
